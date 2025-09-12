@@ -45,7 +45,7 @@ data "cloudflare_zone" "zone" {
 }
 
 resource "cloudflare_dns_record" "www" {
-  zone_id = data.cloudflare_zone.zone.id
+  zone_id = var.cloudflare_zone
   name    = var.domain_name
   content   = hcloud_server.node.ipv4_address
   type    = "A"
