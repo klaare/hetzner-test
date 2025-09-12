@@ -66,7 +66,7 @@ variable "ssh_public_key_path" {
 
 variable "ssh_public_key" {
     description = "public SSH key as text"
-    type = "string"
+    type = string
 }
 
 variable "ssh_private_key_path" {
@@ -77,7 +77,7 @@ variable "ssh_private_key_path" {
 
 variable "ssh_private_key" {
     description = "SSH private key as text"
-    type = "string"
+    type = string
     default = ""
 }
 
