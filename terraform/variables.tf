@@ -58,21 +58,10 @@ variable "ssh_key_name" {
   default     = "terraform-deployer-key"
 }
 
-variable "ssh_public_key_path" {
-  description = "Local path to the public SSH key to upload to Hetzner (id_rsa.pub)"
-  type        = string
-  default     = "~/.ssh/id_rsa.pub"
-}
-
 variable "ssh_public_key" {
     description = "public SSH key as text"
     type = string
-}
-
-variable "ssh_private_key_path" {
-  description = "Local path to the private SSH key used by Ansible"
-  type        = string
-  default     = "~/.ssh/id_rsa"
+    default = ""
 }
 
 variable "ssh_private_key" {
