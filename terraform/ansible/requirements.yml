@@ -1,0 +1,10 @@
+roles:
+  - src: geerlingguy.docker
+    version: ""
+
+  - src: geerlingguy.nodejs
+    version: ""
+    
+collections:
+  - devsec.hardening
+  - hifis.toolkit

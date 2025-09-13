@@ -46,10 +46,10 @@ variable "image" {
   default     = "ubuntu-24.04"
 }
 
-variable "location" {
-  description = "Hetzner location/zone"
+variable "datacenter" {
+  description = "Hetzner datacenter"
   type        = string
-  default     = "nbg1"
+  default     = "nbg1-dc3"
 }
 
 variable "ssh_key_name" {
@@ -61,12 +61,14 @@ variable "ssh_key_name" {
 variable "ssh_public_key" {
     description = "public SSH key as text"
     type = string
+    sensitive = false
     default = ""
 }
 
 variable "ssh_private_key" {
     description = "SSH private key as text"
     type = string
+    sensitive = true
     default = ""
 }
 
@@ -74,4 +76,16 @@ variable "ssh_user" {
   description = "Username created on the server and used by Ansible"
   type        = string
   default     = "ubuntu"
+}
+
+variable "ansible_ssh_host_key_checking" {
+  description = "Set to false to disable SSH host key checking in Ansible (not recommended)"
+  type        = bool
+  default     = true
+}
+
+variable "ansible_verbosity" {
+  description = "Verbosity level for Ansible (0-6)"
+  type        = number
+  default     = 1
 }
