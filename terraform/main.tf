@@ -32,7 +32,7 @@ resource "hcloud_server" "web01" {
   name        = var.server_name
   server_type = var.server_type
   image       = var.image
-  datacenter    = var.datacenter
+  location    = var.location
   placement_group_id = 0
   keep_disk = true
   backups = false

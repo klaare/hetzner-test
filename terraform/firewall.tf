@@ -52,4 +52,14 @@ resource "hcloud_firewall" "firewall" {
       "::/0"
     ]
   }
+  
+    rule {
+    direction = "in"
+    protocol  = "tcp"
+    port      = "8443"
+    description = "cloudpanel setup"
+    source_ips = [
+      "185.236.6.8/32"
+    ]
+  }
 }

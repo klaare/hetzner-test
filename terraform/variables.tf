@@ -46,8 +46,8 @@ variable "image" {
   default     = "ubuntu-24.04"
 }
 
-variable "datacenter" {
-  description = "Hetzner datacenter"
+variable "location" {
+  description = "Hetzner location"
   type        = string
   default     = "nbg1-dc3"
 }
